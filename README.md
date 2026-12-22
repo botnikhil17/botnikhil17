@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nikhil Shinde
 
-### 🤖 AI/ML Developer | Generative AI | Data Science
+### 🤖 AI & Data Science Graduate | AI/ML & GenAI Developer | Python, SQL, RAG, LLMs & MCP | Open to Opportunities
 
 I build intelligent, data-driven applications by combining machine learning, data analytics, and modern Generative AI technologies. I'm interested in solving real-world problems through predictive modeling, LLM-powered applications, and scalable AI solutions.
 
