@@ -1,48 +1,44 @@
-# 👋 Hi, I'm Nikhil Shinde
+# Hi, I'm Nikhil Shinde
 
-### 🤖 AI & Data Science Graduate | AI/ML & GenAI Developer | Python, SQL, RAG, LLMs & MCP | Open to Opportunities
+**AI & Data Science Graduate | AI/ML & Generative AI Developer**
 
-I build intelligent, data-driven applications by combining machine learning, data analytics, and modern Generative AI technologies. I'm interested in solving real-world problems through predictive modeling, LLM-powered applications, and scalable AI solutions.
+I build data-driven applications that combine machine learning, analytics and large language models. My interests include retrieval-augmented generation (RAG), AI agents, predictive modelling and end-to-end data products.
 
-- 🔭 Currently exploring: Generative AI, RAG, LLMs, and AI Agents
-- 🧠 Core interests: Machine Learning, Data Science, NLP, and Predictive Analytics
-- 🛠️ Primary language: Python
-- 📊 Data stack: Pandas, NumPy, SQL, Matplotlib, Scikit-learn
-- 🚀 Goal: Build practical AI solutions that turn data into meaningful insights
+**Open to entry-level opportunities in AI/ML engineering, data science and data analytics.**  
+Based in Pune, India.
 
-### 🧰 Tech Stack
+[LinkedIn](https://www.linkedin.com/in/nikhil-shinde-74bbb5213/) · [Email](mailto:nikhilshinde1718@gmail.com)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Technical skills
 
-### 🚀 Featured Projects
+| Area | Skills and tools |
+| --- | --- |
+| Programming & querying | Python, SQL, NumPy, pandas |
+| Machine learning | scikit-learn, regression, classification, feature engineering, model evaluation |
+| Generative AI | LLMs, RAG, semantic search, Ollama, MCP |
+| Application development | FastAPI, Flask, Streamlit, Git |
+| Analytics & visualization | MySQL, Matplotlib, Seaborn, Power BI, Tableau |
 
-**🔬 LPBF Fatigue Failure Prediction**
-- Machine learning for fatigue-life prediction using materials and experimental data.
-- Focus: Data preprocessing, feature engineering, regression, and model evaluation.
+## Selected projects
 
-**💰 FinGenie AI Dashboard**
-- Financial transaction analysis and data-driven insights.
-- Focus: Data analytics, visualization, and intelligent financial insights.
+| Project | Focus | Status |
+| --- | --- | --- |
+| **DataPilot AI** | Local LLM-powered document Q&A and data analytics with RAG, NumPy and MCP | Under development; public code pending |
+| [**FinGuard AI**](https://github.com/botnikhil17/FinGuard-AI) | Portfolio analytics and financial risk modelling with Python and SQL | Public scaffold; implementation upload pending |
+| [**FinGenie AI**](https://github.com/botnikhil17/FinGenie-AI) | Financial document Q&A using RAG, FastAPI and Ollama | Public scaffold; implementation upload pending |
+| **LPBF Fatigue Failure Prediction** | Applied machine learning and experimental fatigue data analysis | Academic project; public code pending |
+| [**MarketPulse**](https://github.com/botnikhil17/MarketPulse) | Stock-market data ingestion and analytical workflows | Public scaffold; implementation upload pending |
 
-## 📊 GitHub Analytics
+## Education & experience
 
-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=botnikhil17&show_icons=true&theme=tokyonight&hide_border=true)
+- Bachelor of Engineering in Artificial Intelligence & Data Science, SNJB's Late Sau. Kantabai Bhavarlalji Jain College of Engineering, Chandwad.
+- Data Science Intern at NetLeap IT Training & Solutions, Nashik (January–February 2025): data preparation, exploratory analysis, model development and visualization.
 
-- ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=botnikhil17&layout=compact&theme=tokyonight&hide_border=true)
+## Currently working on
 
----
-
-## 🤝 Connect With Me
-
-- 💼 LinkedIn : (www.linkedin.com/in/nikhil-shinde-74bbb5213)
-- 📧 Email : nikhilshinde1718@gmail.com
-- [![GitHub](https://img.shields.io/badge/GitHub-botnikhil17-181717?style=for-the-badge&logo=github)](https://github.com/botnikhil17)
+- Publishing reproducible project implementations with clear documentation, tests and demos.
+- Developing practical local-LLM workflows and strengthening machine learning and SQL skills.
 
 ---
 
-⭐ *Always learning, building, and experimenting with AI.*
+Interested in solving practical problems through data and AI. Feel free to connect on [LinkedIn](https://www.linkedin.com/in/nikhil-shinde-74bbb5213/).
